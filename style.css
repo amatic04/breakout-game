@@ -1,0 +1,10 @@
+body {
+    text-align: center;
+    background-color: rgb(40, 40, 40);
+}
+
+#board {
+    margin-top: 50px;
+    border: 5px solid white;
+    background-color: black;
+}
